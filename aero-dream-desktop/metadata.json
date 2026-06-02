@@ -1,0 +1,6 @@
+{
+  "name": "Aero Dream Desktop",
+  "description": "Nostalgic mid-2000s Frutiger Aero computing environment featuring glassy liquid interfaces, water rise audio loops, interactive bubble diagnostics, and fluid paint canvas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
